@@ -33,7 +33,7 @@
     </td>
     <td width="70%" valign="top">
 
-Sou estudante de Engenharia de Software na **Jala University** (reconhecida na **Dean’s List**) e técnica em Manutenção e Suporte em Informática pelo **IFPE**, com foco em **Desenvolvimento Backend, Arquitetura de Software, Qualidade e Inteligência Artificial Aplicada**.
+Sou estudante de Engenharia de Software na **Jala University** e técnica em Manutenção e Suporte em Informática pelo **IFPE**, com foco em **Desenvolvimento Backend, Arquitetura de Software, Qualidade e Inteligência Artificial Aplicada**.
 
 Tenho experiência prática no desenvolvimento e homologação de aplicações backend, APIs RESTful, integrações com serviços externos, pipelines **RAG** com busca semântica e automação de testes. Também atuei no projeto **ServidorOn (IFPE / Parceria Petrobras)** com análise de código-fonte, consultas SQL, integração com a API do WhatsApp (Meta) e liderança operacional de suporte.
 
@@ -69,7 +69,7 @@ Tenho experiência prática no desenvolvimento e homologação de aplicações b
     <td width="70%" valign="top">
 
 * 🎓 **Formação Acadêmica:**
-  * **Bacharelado em Engenharia de Software** — *Jala University (em andamento • Dean’s List)*
+  * **Bacharelado em Engenharia de Software** — *Jala University (em andamento)*
   * **Técnico em Manutenção e Suporte em Informática** — *IFPE (concluído)*
 
 * 🚀 **Frentes Técnicas:**
