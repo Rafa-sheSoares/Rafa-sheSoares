@@ -1,110 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 272" width="100%" role="img" aria-label="Rafaela Soares — Backend, Arquitetura de Software, IA Aplicada e QA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 268" width="100%" role="img" aria-label="Rafaela Soares — Engenharia de Software, Backend, IA Aplicada e Qualidade">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="55%" stop-color="#111923" />
-      <stop offset="100%" stop-color="#0d141c" />
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151221" />
+      <stop offset="55%" stop-color="#1d1730" />
+      <stop offset="100%" stop-color="#161426" />
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.75" />
-      <stop offset="50%" stop-color="#30363d" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.65" />
+    <linearGradient id="borderHero" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.65" />
     </linearGradient>
-    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14b8a6" />
-      <stop offset="100%" stop-color="#38bdf8" />
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="48%" stop-color="#d8b4fe" />
+      <stop offset="100%" stop-color="#a5f3fc" />
     </linearGradient>
+    <radialGradient id="softGlow" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#151221" stop-opacity="0" />
+    </radialGradient>
   </defs>
 
-  <!-- Main Window Container -->
-  <rect x="2" y="2" width="916" height="268" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="2" y="2" width="916" height="264" rx="16" fill="url(#bgHero)" stroke="url(#borderHero)" stroke-width="1.4" />
+  <rect x="2" y="2" width="916" height="264" rx="16" fill="url(#softGlow)" />
 
-  <!-- Top Editor Bar -->
-  <path d="M 3 16 Q 3 3 16 3 L 904 3 Q 917 3 917 16 L 917 40 L 3 40 Z" fill="#161b22" />
-  <line x1="3" y1="40" x2="917" y2="40" stroke="#262c36" stroke-width="1" />
-
-  <!-- Window Controls -->
-  <circle cx="24" cy="21" r="5.5" fill="#ef4444" opacity="0.85" />
-  <circle cx="42" cy="21" r="5.5" fill="#f59e0b" opacity="0.85" />
-  <circle cx="60" cy="21" r="5.5" fill="#10b981" opacity="0.85" />
-
-  <!-- Tab Title -->
-  <text x="84" y="25" fill="#8b949e" font-family="Consolas, 'Cascadia Code', 'Fira Code', monospace" font-size="12">
-    ~/rafa-shesoares/rafaela.config.ts
-  </text>
-  <text x="894" y="25" text-anchor="end" fill="#14b8a6" font-family="Consolas, 'Cascadia Code', monospace" font-size="11">
-    UTF-8 • TypeScript
+  <!-- Barra superior delicada -->
+  <path d="M 3 17 Q 3 3 17 3 L 903 3 Q 917 3 917 17 L 917 38 L 3 38 Z" fill="#1d182d" />
+  <line x1="3" y1="38" x2="917" y2="38" stroke="#2e2647" stroke-width="1" />
+  <circle cx="24" cy="20.5" r="5" fill="#fb7185" opacity="0.85" />
+  <circle cx="41" cy="20.5" r="5" fill="#fbbf24" opacity="0.85" />
+  <circle cx="58" cy="20.5" r="5" fill="#c084fc" opacity="0.85" />
+  <text x="80" y="24.5" fill="#a79ec0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" letter-spacing="0.3">
+    ✿ rafaela.perfil.ts — tech, café &amp; código limpo
   </text>
 
-  <!-- Left Column: Identity & Prompt -->
-  <rect x="28" y="60" width="166" height="24" rx="12" fill="#0f292a" stroke="#14b8a6" stroke-width="0.9" stroke-opacity="0.6" />
-  <circle cx="42" cy="72" r="3.8" fill="#14b8a6">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
-  </circle>
-  <text x="53" y="76" fill="#5eead4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">
-    RECIFE, PE • BRASIL
-  </text>
-
-  <text x="28" y="124" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4">
+  <!-- Coluna Esquerda -->
+  <text x="34" y="102" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6">
     Rafaela Soares
   </text>
 
-  <text x="28" y="153" fill="#c9d1d9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="15" font-weight="600">
-    Desenvolvedora Backend Júnior • Engenharia de Software
-  </text>
-  <text x="28" y="175" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="13.5">
-    Arquitetura de Sistemas • IA Aplicada (RAG) &amp; Qualidade (QA)
+  <!-- Traco duplo delicado inspirado na referencia mas na paleta sakura/lavanda -->
+  <rect x="36" y="116" width="64" height="3.2" rx="1.6" fill="#f472b6" />
+  <rect x="107" y="116" width="28" height="3.2" rx="1.6" fill="#c084fc" />
+  <rect x="142" y="116" width="14" height="3.2" rx="1.6" fill="#7dd3fc" />
+
+  <text x="34" y="146" fill="#d8b4fe" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">
+    ENGENHARIA DE SOFTWARE • JALA UNIVERSITY  |  TÉCNICA EM TI • IFPE
   </text>
 
-  <!-- Animated Prompt Box -->
-  <rect x="28" y="198" width="424" height="44" rx="8" fill="#0b0f14" stroke="#21262d" stroke-width="1" />
-  <text x="42" y="218" fill="#14b8a6" font-family="Consolas, 'Cascadia Code', monospace" font-size="12.5" font-weight="700">
-    ❯
+  <text x="34" y="180" fill="#f472b6" font-family="Consolas, 'Cascadia Code', monospace" font-size="14" font-weight="700">
+    ›
   </text>
-  <text x="58" y="218" fill="#e6edf3" font-family="Consolas, 'Cascadia Code', monospace" font-size="12">
-    construindo APIs resilientes &amp; pipelines RAG
-    <tspan fill="#14b8a6" font-weight="700">
-      _
+  <text x="50" y="180" fill="#f5f3ff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="500">
+    Construindo APIs bem estruturadas, soluções com IA e sistemas confiáveis
+    <tspan fill="#f472b6" font-weight="700">
+      |
       <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
     </tspan>
   </text>
-  <text x="58" y="234" fill="#8b949e" font-family="Consolas, 'Cascadia Code', monospace" font-size="11">
-    status: aberta a oportunidades em Backend, IA &amp; QA
+
+  <text x="34" y="216" fill="#9f96b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="1.5">
+    BACKEND  •  ARQUITETURA  •  IA &amp; RAG  •  QUALIDADE (QA)  •  RECIFE, PE
   </text>
 
-  <!-- Right Column: Typed Code Block -->
-  <rect x="476" y="56" width="416" height="194" rx="10" fill="#0b0f14" stroke="#262c36" stroke-width="1.2" />
-  <line x1="476" y1="80" x2="892" y2="80" stroke="#1b222c" stroke-width="1" />
-  <text x="492" y="72" fill="#6e7681" font-family="Consolas, 'Cascadia Code', monospace" font-size="11">
-    // resumo executivo
-  </text>
+  <!-- Coluna Direita: Mini card de codigo suave -->
+  <rect x="536" y="54" width="354" height="190" rx="12" fill="#110e1b" stroke="#2e2647" stroke-width="1.2" />
+  <g font-family="Consolas, 'Cascadia Code', monospace" font-size="11.8">
+    <text x="554" y="82" fill="#6d6487">1</text>
+    <text x="574" y="82">
+      <tspan fill="#f472b6">const</tspan>
+      <tspan fill="#e9d5ff"> rafaela</tspan>
+      <tspan fill="#cbd5e1"> = {</tspan>
+    </text>
 
-  <g font-family="Consolas, 'Cascadia Code', 'Fira Code', monospace" font-size="12.2">
-    <text x="492" y="102">
-      <tspan fill="#ff7b72">const</tspan>
-      <tspan fill="#79c0ff"> perfil</tspan>
-      <tspan fill="#c9d1d9"> = {</tspan>
+    <text x="554" y="105" fill="#6d6487">2</text>
+    <text x="588" y="105">
+      <tspan fill="#c4b5fd">local:</tspan>
+      <tspan fill="#fbcfe8"> "Recife, PE"</tspan><tspan fill="#94a3b8">,</tspan>
     </text>
-    <text x="508" y="123">
-      <tspan fill="#e6edf3">formacao:</tspan>
-      <tspan fill="#a5d6ff"> ["Jala University", "IFPE"]</tspan><tspan fill="#8b949e">,</tspan>
+
+    <text x="554" y="128" fill="#6d6487">3</text>
+    <text x="588" y="128">
+      <tspan fill="#c4b5fd">estudo:</tspan>
+      <tspan fill="#fbcfe8"> "Eng. Software · Jala &amp; IFPE"</tspan><tspan fill="#94a3b8">,</tspan>
     </text>
-    <text x="508" y="144">
-      <tspan fill="#e6edf3">atuacao:</tspan>
-      <tspan fill="#a5d6ff"> "ServidorOn (IFPE &amp; Petrobras)"</tspan><tspan fill="#8b949e">,</tspan>
+
+    <text x="554" y="151" fill="#6d6487">4</text>
+    <text x="588" y="151">
+      <tspan fill="#c4b5fd">projeto:</tspan>
+      <tspan fill="#a5f3fc"> "ServidorOn (IFPE &amp; Petrobras)"</tspan><tspan fill="#94a3b8">,</tspan>
     </text>
-    <text x="508" y="165">
-      <tspan fill="#e6edf3">stack:</tspan>
-      <tspan fill="#5eead4"> ["Java", "TS/Node", "Python", "C#"]</tspan><tspan fill="#8b949e">,</tspan>
+
+    <text x="554" y="174" fill="#6d6487">5</text>
+    <text x="588" y="174">
+      <tspan fill="#c4b5fd">foco:</tspan>
+      <tspan fill="#a5f3fc"> ["Backend", "IA / RAG", "QA"]</tspan><tspan fill="#94a3b8">,</tspan>
     </text>
-    <text x="508" y="186">
-      <tspan fill="#e6edf3">foco:</tspan>
-      <tspan fill="#5eead4"> ["APIs REST", "RAG", "Testes/QA"]</tspan><tspan fill="#8b949e">,</tspan>
+
+    <text x="554" y="197" fill="#6d6487">6</text>
+    <text x="588" y="197">
+      <tspan fill="#c4b5fd">conquista:</tspan>
+      <tspan fill="#fde68a"> "1º Lugar XBase · Artigo SBC"</tspan>
     </text>
-    <text x="508" y="207">
-      <tspan fill="#e6edf3">premio:</tspan>
-      <tspan fill="#fcd34d"> "1º Lugar XBase 2026 &amp; Artigo SBC"</tspan>
+
+    <text x="554" y="220" fill="#6d6487">7</text>
+    <text x="574" y="220">
+      <tspan fill="#cbd5e1">}</tspan>
+      <tspan fill="#c084fc"> ✿</tspan>
     </text>
-    <text x="492" y="228" fill="#c9d1d9">};</text>
   </g>
 </svg>

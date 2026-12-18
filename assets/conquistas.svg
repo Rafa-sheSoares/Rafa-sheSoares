@@ -1,76 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 154" width="100%" role="img" aria-label="Marcos e Conquistas: 1º Lugar XBase 2026 ERBASE, Artigo Publicado na SBC e Projeto ServidorOn IFPE Petrobras">
-  <!-- Card 1: 1º Lugar XBase 2026 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 162" width="100%" role="img" aria-label="Conquistas: 1º Lugar XBase 2026, Artigo Científico na SBC e Projeto ServidorOn IFPE Petrobras">
+  <!-- Card 1 -->
   <g transform="translate(2, 2)">
-    <rect x="0" y="0" width="294" height="150" rx="12" fill="#121820" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.55" />
-    <rect x="16" y="16" width="96" height="22" rx="6" fill="#2b2111" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.6" />
-    <text x="64" y="31" text-anchor="middle" fill="#fcd34d" font-family="Consolas, 'Cascadia Code', monospace" font-size="11" font-weight="700">
-      ★ 1º LUGAR
-    </text>
-    <text x="276" y="31" text-anchor="end" fill="#8b949e" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">
-      2026
-    </text>
+    <rect x="0" y="0" width="294" height="156" rx="12" fill="#161324" stroke="#2e2647" stroke-width="1.2" />
+    <path d="M 10 1 L 284 1" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" />
 
-    <text x="16" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="16" font-weight="700">
-      Mostra de Protótipos XBase
-    </text>
-    <text x="16" y="88" fill="#fcd34d" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12.5" font-weight="600">
-      ERBASE • Projeto IFgenia
-    </text>
-    <text x="16" y="113" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      Assistente com arquitetura RAG e n8n
-    </text>
-    <text x="16" y="131" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      para leitura acessível de editais.
-    </text>
+    <circle cx="42" cy="48" r="21" fill="#292018" stroke="#fbbf24" stroke-width="1.3" />
+    <text x="42" y="54" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="800">1º</text>
+
+    <text x="74" y="42" fill="#fbbf24" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">LUGAR • PREMIAÇÃO</text>
+    <text x="74" y="60" fill="#f8fafc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700">Mostra XBase 2026</text>
+
+    <text x="22" y="96" fill="#a79ec0" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">ERBASE • Projeto IFgenia</text>
+    <text x="22" y="119" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">IA Generativa com RAG e n8n para</text>
+    <text x="22" y="137" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">simplificar a leitura de editais.</text>
   </g>
 
-  <!-- Card 2: Artigo Publicado na SBC -->
+  <!-- Card 2 -->
   <g transform="translate(313, 2)">
-    <rect x="0" y="0" width="294" height="150" rx="12" fill="#121820" stroke="#14b8a6" stroke-width="1.2" stroke-opacity="0.55" />
-    <rect x="16" y="16" width="132" height="22" rx="6" fill="#0f292a" stroke="#14b8a6" stroke-width="0.8" stroke-opacity="0.6" />
-    <text x="82" y="31" text-anchor="middle" fill="#5eead4" font-family="Consolas, 'Cascadia Code', monospace" font-size="11" font-weight="700">
-      ◆ ARTIGO SBC
-    </text>
-    <text x="276" y="31" text-anchor="end" fill="#8b949e" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">
-      PUBLICAÇÃO
-    </text>
+    <rect x="0" y="0" width="294" height="156" rx="12" fill="#161324" stroke="#2e2647" stroke-width="1.2" />
+    <path d="M 10 1 L 284 1" stroke="#f472b6" stroke-width="2.6" stroke-linecap="round" />
 
-    <text x="16" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="16" font-weight="700">
-      Publicação Científica SBC
-    </text>
-    <text x="16" y="88" fill="#5eead4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12.5" font-weight="600">
-      Sociedade Brasileira de Computação
-    </text>
-    <text x="16" y="113" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      Autoria científica validando o pipeline
-    </text>
-    <text x="16" y="131" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      de IA Generativa do projeto IFgenia.
-    </text>
+    <circle cx="42" cy="48" r="21" fill="#2b1729" stroke="#f472b6" stroke-width="1.3" />
+    <text x="42" y="53" text-anchor="middle" fill="#fbcfe8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="800">SBC</text>
+
+    <text x="74" y="42" fill="#f472b6" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">ARTIGO CIENTÍFICO</text>
+    <text x="74" y="60" fill="#f8fafc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700">Publicado na SBC</text>
+
+    <text x="22" y="96" fill="#a79ec0" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">Pesquisa Aplicada • IFgenia</text>
+    <text x="22" y="119" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">Publicação científica validando a</text>
+    <text x="22" y="137" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">arquitetura e resultados do assistente.</text>
   </g>
 
-  <!-- Card 3: ServidorOn IFPE & Petrobras -->
+  <!-- Card 3 -->
   <g transform="translate(624, 2)">
-    <rect x="0" y="0" width="294" height="150" rx="12" fill="#121820" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55" />
-    <rect x="16" y="16" width="138" height="22" rx="6" fill="#102436" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.6" />
-    <text x="85" y="31" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, 'Cascadia Code', monospace" font-size="11" font-weight="700">
-      ● PROEXT / PIBEX
-    </text>
-    <text x="276" y="31" text-anchor="end" fill="#8b949e" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">
-      IFPE
-    </text>
+    <rect x="0" y="0" width="294" height="156" rx="12" fill="#161324" stroke="#2e2647" stroke-width="1.2" />
+    <path d="M 10 1 L 284 1" stroke="#c084fc" stroke-width="2.6" stroke-linecap="round" />
 
-    <text x="16" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="16" font-weight="700">
-      Projeto ServidorOn
-    </text>
-    <text x="16" y="88" fill="#7dd3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12.5" font-weight="600">
-      Parceria IFPE &amp; Petrobras
-    </text>
-    <text x="16" y="113" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      Análise de código, SQL, API WhatsApp
-    </text>
-    <text x="16" y="131" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12">
-      (Meta) e liderança operacional.
-    </text>
+    <circle cx="42" cy="48" r="21" fill="#231938" stroke="#c084fc" stroke-width="1.3" />
+    <text x="42" y="53" text-anchor="middle" fill="#e9d5ff" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="800">IFPE</text>
+
+    <text x="74" y="42" fill="#c084fc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">EXTENSÃO &amp; PRÁTICA</text>
+    <text x="74" y="60" fill="#f8fafc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700">Projeto ServidorOn</text>
+
+    <text x="22" y="96" fill="#a79ec0" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">IFPE &amp; Parceria Petrobras</text>
+    <text x="22" y="119" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">SQL, depuração de código, integração</text>
+    <text x="22" y="137" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.2">WhatsApp (Meta) e liderança técnica.</text>
   </g>
 </svg>
