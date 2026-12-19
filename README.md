@@ -28,7 +28,7 @@
     </td>
     <td width="72%" valign="top">
 
-Me chamo **Rafaela Soares**, moro em **Recife, PE** e sou estudante de Engenharia de Software na **Jala University** e técnica em Manutenção e Suporte em Informática pelo **IFPE**. Gosto de construir o que faz um sistema funcionar de verdade por trás da tela: APIs bem organizadas, bancos de dados consistentes, testes que trazem segurança e aplicações com IA que resolvem problemas reais.
+Me chamo **Rafaela Soares**, moro em Olinda, PE e sou estudante de Engenharia de Software na **Jala University** e técnica em Manutenção e Suporte em Informática pelo **IFPE**. Gosto de construir o que faz um sistema funcionar de verdade por trás da tela: APIs bem organizadas, bancos de dados consistentes, testes que trazem segurança e aplicações com IA que resolvem problemas reais.
 
 <br>
 
