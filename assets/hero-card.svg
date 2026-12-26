@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 258" width="100%" role="img" aria-label="Rafaela Soares — Engenharia de Software, Backend, IA Aplicada e Qualidade">
+  <defs>
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151221" />
+      <stop offset="60%" stop-color="#1a162a" />
+      <stop offset="100%" stop-color="#141220" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="52%" stop-color="#ddd6fe" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="254" rx="16" fill="url(#bgHero)" stroke="#2c2442" stroke-width="1.1" />
+
+  <!-- Barra superior suave -->
+  <path d="M 3 17 Q 3 3 17 3 L 903 3 Q 917 3 917 17 L 917 37 L 3 37 Z" fill="#1b162b" />
+  <line x1="3" y1="37" x2="917" y2="37" stroke="#28213d" stroke-width="1" />
+  <circle cx="24" cy="20" r="4.6" fill="#f472b6" opacity="0.65" />
+  <circle cx="40" cy="20" r="4.6" fill="#c084fc" opacity="0.65" />
+  <circle cx="56" cy="20" r="4.6" fill="#93c5fd" opacity="0.65" />
+  <text x="78" y="24" fill="#9c93b5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" letter-spacing="0.2">
+    ✿ rafaela.perfil.ts
+  </text>
+
+  <!-- Coluna Esquerda -->
+  <text x="36" y="98" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">
+    Rafaela Soares
+  </text>
+
+  <rect x="38" y="112" width="92" height="2.4" rx="1.2" fill="url(#lineGrad)" />
+
+  <text x="36" y="141" fill="#d8b4fe" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="0.9">
+    Engenharia de Software · Jala University   |   Técnica em TI · IFPE
+  </text>
+
+  <text x="36" y="175" fill="#f9a8d4" font-family="Consolas, 'Cascadia Code', monospace" font-size="13.5">
+    ›
+  </text>
+  <text x="51" y="175" fill="#f1effa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.2" font-weight="400">
+    Estudando, construindo projetos e buscando oportunidade em Backend, QA &amp; IA
+  </text>
+
+  <text x="36" y="210" fill="#8f86a8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="1.1">
+    Olinda, PE  ·  Backend  ·  Arquitetura  ·  IA &amp; RAG  ·  Qualidade
+  </text>
+
+  <!-- Coluna Direita: Bloco de codigo limpo e sereno -->
+  <rect x="546" y="54" width="340" height="178" rx="12" fill="#120f1d" stroke="#261f3b" stroke-width="1" />
+  <g font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5">
+    <text x="566" y="81">
+      <tspan fill="#f9a8d4">const</tspan>
+      <tspan fill="#e9d5ff"> rafaela</tspan>
+      <tspan fill="#9c93b5"> = {</tspan>
+    </text>
+    <text x="582" y="104">
+      <tspan fill="#c4b5fd">local:</tspan>
+      <tspan fill="#f1effa"> "Olinda, PE"</tspan><tspan fill="#6d6487">,</tspan>
+    </text>
+    <text x="582" y="127">
+      <tspan fill="#c4b5fd">graduacao:</tspan>
+      <tspan fill="#f1effa"> "Eng. Software · Jala"</tspan><tspan fill="#6d6487">,</tspan>
+    </text>
+    <text x="582" y="150">
+      <tspan fill="#c4b5fd">formacao:</tspan>
+      <tspan fill="#f1effa"> "Técnica em TI · IFPE"</tspan><tspan fill="#6d6487">,</tspan>
+    </text>
+    <text x="582" y="173">
+      <tspan fill="#c4b5fd">foco:</tspan>
+      <tspan fill="#bae6fd"> ["Backend", "QA", "IA / RAG"]</tspan><tspan fill="#6d6487">,</tspan>
+    </text>
+    <text x="582" y="196">
+      <tspan fill="#c4b5fd">destaque:</tspan>
+      <tspan fill="#fbcfe8"> "1º Lugar XBase · Artigo SBC"</tspan>
+    </text>
+    <text x="566" y="217">
+      <tspan fill="#9c93b5">}</tspan>
+      <tspan fill="#d8b4fe"> ✿</tspan>
+    </text>
+  </g>
+</svg>

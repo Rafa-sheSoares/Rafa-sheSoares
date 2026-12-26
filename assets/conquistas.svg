@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="100%" role="img" aria-label="Conquistas: 1º Lugar XBase 2026, Artigo Científico na SBC e Formação Técnica e Projeto ServidorOn no IFPE">
+  <defs>
+    <linearGradient id="topRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#f472b6" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="topLav" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ddd6fe" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ddd6fe" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="topBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="294" height="150" rx="13" fill="#161324" stroke="#28213d" stroke-width="1" />
+    <line x1="18" y1="1" x2="276" y2="1" stroke="url(#topRose)" stroke-width="1.6" stroke-linecap="round" />
+
+    <circle cx="40" cy="46" r="19" fill="#211829" stroke="#f9a8d4" stroke-width="1" stroke-opacity="0.65" />
+    <text x="40" y="51" text-anchor="middle" fill="#fbcfe8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="700">1º</text>
+
+    <text x="70" y="41" fill="#f9a8d4" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.1">EVENTO &amp; PREMIAÇÃO</text>
+    <text x="70" y="58" fill="#f5f3ff" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="700">Mostra XBase 2026</text>
+
+    <text x="22" y="92" fill="#9c93b5" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5">ERBASE · Projeto IFgenia</text>
+    <text x="22" y="114" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">1º lugar com assistente em RAG e n8n</text>
+    <text x="22" y="132" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">para leitura acessível de editais.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(313, 2)">
+    <rect x="0" y="0" width="294" height="150" rx="13" fill="#161324" stroke="#28213d" stroke-width="1" />
+    <line x1="18" y1="1" x2="276" y2="1" stroke="url(#topLav)" stroke-width="1.6" stroke-linecap="round" />
+
+    <circle cx="40" cy="46" r="19" fill="#1d1830" stroke="#c4b5fd" stroke-width="1" stroke-opacity="0.65" />
+    <text x="40" y="51" text-anchor="middle" fill="#e9d5ff" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700">SBC</text>
+
+    <text x="70" y="41" fill="#c4b5fd" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.1">ARTIGO CIENTÍFICO</text>
+    <text x="70" y="58" fill="#f5f3ff" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="700">Publicado na SBC</text>
+
+    <text x="22" y="92" fill="#9c93b5" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5">Pesquisa Aplicada · IFgenia</text>
+    <text x="22" y="114" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Artigo publicado pela Sociedade</text>
+    <text x="22" y="132" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Brasileira de Computação.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(624, 2)">
+    <rect x="0" y="0" width="294" height="150" rx="13" fill="#161324" stroke="#28213d" stroke-width="1" />
+    <line x1="18" y1="1" x2="276" y2="1" stroke="url(#topBlue)" stroke-width="1.6" stroke-linecap="round" />
+
+    <circle cx="40" cy="46" r="19" fill="#171d2e" stroke="#93c5fd" stroke-width="1" stroke-opacity="0.65" />
+    <text x="40" y="51" text-anchor="middle" fill="#bae6fd" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="700">IFPE</text>
+
+    <text x="70" y="41" fill="#93c5fd" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.1">CONCLUÍDO · 07/2026</text>
+    <text x="70" y="58" fill="#f5f3ff" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="700">Formação &amp; ServidorOn</text>
+
+    <text x="22" y="92" fill="#9c93b5" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5">IFPE · Parceria Petrobras</text>
+    <text x="22" y="114" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Técnica formada e ciclo concluído em</text>
+    <text x="22" y="132" fill="#dcd7eb" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">SQL, código, API WhatsApp e suporte.</text>
+  </g>
+</svg>

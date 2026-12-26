@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 42" width="100%" role="img" aria-label="02 — Conquistas e formação">
+  <defs>
+    <linearGradient id="divLine02" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#f472b6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="5" width="224" height="32" rx="16" fill="#171326" stroke="#2b2342" stroke-width="0.9" />
+  <text x="18" y="25.5" fill="#c4b5fd" font-family="Consolas, 'Cascadia Code', monospace" font-size="11.5" font-weight="600">02</text>
+  <text x="42" y="25.5" fill="#f9a8d4" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5">✿</text>
+  <text x="60" y="25.5" fill="#f3f0ff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">Conquistas e formação</text>
+  <line x1="238" y1="21" x2="914" y2="21" stroke="url(#divLine02)" stroke-width="1" stroke-linecap="round" />
+</svg>
